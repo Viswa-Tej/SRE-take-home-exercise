@@ -38,12 +38,12 @@ All 12 tests should pass. The test suite uses a separate SQLite database so it d
 ---
 
 ## Endpoints
-POST /jobs/url          Submit a URL fetch job
-POST /jobs/text         Submit a text stats job
-GET  /jobs              List recent jobs (default: last 20)
-GET  /jobs/{id}         Get job and current status
-GET  /jobs/{id}/result  Get result only — 409 if still running, 422 if failed
-GET  /healthz           Health check and worker stats
+- **`POST /jobs/url`**          Submit a URL fetch job
+- **`POST /jobs/text`**         Submit a text stats job
+- **`GET  /jobs`**              List recent jobs (default: last 20)
+- **`GET  /jobs/{id}`**         Get job and current status
+- **`GET  /jobs/{id}/result`**  Get result only — 409 if still running, 422 if failed
+- **`GET  /healthz`**           Health check and worker stats
 
 Job lifecycle: `pending → running → succeeded` or `failed`
 
